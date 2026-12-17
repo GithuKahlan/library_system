@@ -27,7 +27,6 @@ python main.py prints this interactive menu (1–8) in the terminal:
 7.View Borrow Records
 8.Save & Exit
 
-
 ======================================== 
 Select an option (1-8): 2 Enter User ID (e.g., U001): K001 Enter Full Name: Kahlan Sultan
 Typical operations include:
