@@ -16,7 +16,8 @@ python main.py
 Example Usage
 python main.py prints this interactive menu (1–8) in the terminal:
 
-======================================== LIBRARY MANAGEMENT SYSTEM
+======================================== LIBRARY MANAGEMENT SYSTEM ======================================== 
+
 1.Add a New Book
 2.Register a New User
 3.View All Books
@@ -24,7 +25,9 @@ python main.py prints this interactive menu (1–8) in the terminal:
 5.Borrow a Book
 6.Return a Book
 7.View Borrow Records
-8Save & Exit
+8.Save & Exit
+
+
 ======================================== 
 Select an option (1-8): 2 Enter User ID (e.g., U001): K001 Enter Full Name: Kahlan Sultan
 Typical operations include:
