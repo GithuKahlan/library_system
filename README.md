@@ -1,3 +1,12 @@
+
+Library Management System
+
+Student: Kahlan Sultan Mohammed Al-Awzari (GH1057307)
+
+Course: Python Programming — Gisma University of Applied Sciences
+
+Dr: Jeniffer Callou
+
 Library Management System is a console based python application that is used to administer a library's book collection, registered users, borrowing and returning of books and even borrow history records as well. It is based on object-oriented programming (Python) and plain-text file persistence; meaning that library data is loaded on start-up and remains saved across sessions without the need for an external database.
 
 Installation and Execution Instructions:
